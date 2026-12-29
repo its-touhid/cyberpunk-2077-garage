@@ -157,4 +157,4 @@ and a missing Visual C++ runtime.
 
 ---
 
-*Cyberpunk 2077 · Updated 2026-12-28 · Shared under the MIT License*
+*Cyberpunk 2077 · Updated 2026-12-29 · Shared under the MIT License*
